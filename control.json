@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "models": [
+    { "id": "openrouter/free", "name": "OpenRouter Free (Auto)" },
+    { "id": "deepseek/deepseek-chat", "name": "DeepSeek V3" },
+    { "id": "google/gemini-2.5-flash", "name": "Gemini 2.5 Flash" },
+    { "id": "openai/gpt-4o-mini", "name": "GPT-4o Mini" },
+    { "id": "anthropic/claude-3.5-haiku", "name": "Claude 3.5 Haiku" }
+  ]
+}

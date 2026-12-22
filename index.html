@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swift AI — Настройка часов</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <div class="brand">
+        <span class="dot"></span>
+        <h1>Swift <span class="accent">AI</span></h1>
+      </div>
+      <p class="subtitle">Настройка OpenRouter API-ключа для REDMI Watch 6</p>
+
+      <div class="field">
+        <label for="pairCode">Код с экрана часов</label>
+        <input id="pairCode" type="text" placeholder="Например: A7K9M2P4" maxlength="16" autocomplete="off" />
+      </div>
+
+      <div class="field">
+        <label for="apiKey">OpenRouter API Key</label>
+        <div class="key-wrap">
+          <input id="apiKey" type="password" placeholder="sk-or-v1-..." autocomplete="off" />
+          <button id="toggleKey" type="button" class="ghost-btn">Показать</button>
+        </div>
+        <small class="hint">Ключ можно получить на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a></small>
+      </div>
+
+      <div class="row">
+        <div class="field half">
+          <label for="model">Модель по умолчанию</label>
+          <select id="model">
+            <option value="openrouter/free">OpenRouter Free (Auto)</option>
+            <option value="deepseek/deepseek-chat">DeepSeek V3</option>
+            <option value="google/gemini-2.5-flash">Gemini 2.5 Flash</option>
+            <option value="openai/gpt-4o-mini">GPT-4o Mini</option>
+            <option value="anthropic/claude-3.5-haiku">Claude 3.5 Haiku</option>
+          </select>
+        </div>
+
+        <div class="field half">
+          <label for="replyStyle">Длина ответа</label>
+          <select id="replyStyle">
+            <option value="short">Кратко</option>
+            <option value="balanced" selected>Средне</option>
+            <option value="detailed">Подробно</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="relayUrl">URL релея (Cloudflare Worker)</label>
+        <input id="relayUrl" type="url" placeholder="https://swift-ai-relay.example.workers.dev" />
+      </div>
+
+      <div class="actions">
+        <button id="checkBtn" type="button" class="secondary-btn">Проверить ключ</button>
+        <button id="sendBtn" type="button" class="primary-btn">Отправить на часы</button>
+      </div>
+
+      <div id="status" class="status hidden"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
